@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#176b5b">
+  <title>ساحة الألعاب | أحب لغتي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="قارئ بهجة الرقمي - الرئيسية">
+        <span class="brand-mark">ق</span>
+        <span><strong>قارئ بهجة الرقمي</strong><small>مادة أحب لغتي · الصف الأول</small></span>
+      </a>
+      <div class="topbar-actions">
+        <span class="school-pill"> مدرسة  </span>
+        <button class="icon-button" id="teacherToggle" aria-label="لوحة المعلمة" title="لوحة المعلمة">👩‍🏫</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">مغامرتك التعليمية تبدأ هنا</span>
+          <h1>أقرأ بمتعة، <span>أتعلم بتميّز،</span><br>وأعتز بهويتي.</h1>
+          <p>رحلة صغيرة نحو كلمات كبيرة، مليئة بالاكتشاف والإنجاز وحب عُمان.</p>
+          <div class="hero-meta"><span>📚 حروف وكلمات</span><span>⭐ إنجازات</span><span>🇴🇲 هويتي العُمانية</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun">☀️</div>
+          <div class="mountains"></div>
+          <div class="fort">🏰</div>
+          <div class="book">📖</div>
+          <div class="star star-one">✦</div><div class="star star-two">✧</div>
+          <div class="art-caption">نتعلّم معًا<br><b>ونكبر بالمعرفة</b></div>
+        </div>
+      </section>
+
+      <section class="welcome-row">
+        <div>
+          <p class="section-kicker">مساحتي التعليمية</p>
+          <h2>أهلًا بك يا <span id="welcomeName">قارئنا الصغير</span>! <span class="wave">👋</span></h2>
+          <p class="muted">اختر اسمك لتتابع رحلتك وتجمع نجومك.</p>
+        </div>
+        <div class="student-picker">
+          <label for="studentSelect">ملف الطالب</label>
+          <select id="studentSelect" aria-label="اختيار الطالب"></select>
+          <button class="small-link" id="addStudentBtn">＋ إضافة طالب تجريبي</button>
+        </div>
+      </section>
+
+      <section class="stats-grid" aria-label="ملخص الإنجازات">
+        <article class="stat-card mint"><span class="stat-icon">⭐</span><div><small>نجومي</small><strong id="studentPoints">0</strong><small>نقطة تشجيعية</small></div></article>
+        <article class="stat-card cream"><span class="stat-icon">📖</span><div><small>أنشطة أنجزتها</small><strong id="studentCompleted">0</strong><small>نشاط تعليمي</small></div></article>
+        <article class="stat-card lavender"><span class="stat-icon">🏅</span><div><small>أوسمتي</small><strong id="studentBadges">0</strong><small>وسام مكتسب</small></div></article>
+        <article class="stat-card peach"><span class="stat-icon">🌱</span><div><small>تقدّمي</small><strong id="studentProgress">0%</strong><small>من أنشطة النموذج</small></div></article>
+      </section>
+
+      <section class="content-grid">
+        <div class="main-column">
+          <div class="section-heading"><div><p class="section-kicker">تعلّم والعب</p><h2>اختر مغامرتك</h2></div><span class="heading-decor">✦ ✦ ✦</span></div>
+          <div class="activity-grid">
+            <article class="activity-card activity-green">
+              <div class="activity-illustration">أ ب ت</div><span class="tag">المستوى ١</span>
+              <h3>حديقة الحروف</h3><p>تعرّف إلى الحرف واختر الكلمة التي تبدأ به.</p>
+              <button class="primary-button activity-btn" data-activity="letters">ابدأ النشاط <span>←</span></button>
+            </article>
+            <article class="activity-card activity-yellow">
+              <div class="activity-illustration">كَلِمَة</div><span class="tag">المستوى ٢</span>
+              <h3>قطار الكلمات</h3><p>اختر الكلمة المناسبة للصورة وتدرّب على القراءة.</p>
+              <button class="primary-button activity-btn" data-activity="words">ابدأ النشاط <span>←</span></button>
+            </article>
+            <article class="activity-card activity-blue">
+              <div class="activity-illustration">✍️</div><span class="tag">المستوى ٣</span>
+              <h3>أكتب وأبدع</h3><p>تدرّب على كتابة كلمة قصيرة وتكوين جملة.</p>
+              <button class="primary-button activity-btn" data-activity="writing">ابدأ النشاط <span>←</span></button>
+            </article>
+            <article class="activity-card activity-rose">
+              <div class="activity-illustration">🇴🇲</div><span class="tag">هويتي ومواطنتي</span>
+              <h3>عُمان في قلبي</h3><p>تعلّم كلمات عن عُمان وسلوكيات المواطنة الجميلة.</p>
+              <button class="primary-button activity-btn" data-activity="oman">ابدأ النشاط <span>←</span></button>
+            </article>
+          </div>
+
+          <section class="panel journey-panel">
+            <div class="section-heading"><div><p class="section-kicker">خطواتي الصغيرة</p><h2>مساري التعليمي</h2></div><span class="journey-emoji">🧭</span></div>
+            <div class="journey-track" id="journeyTrack"></div>
+          </section>
+
+          <section class="panel class-panel">
+            <div class="section-heading"><div><p class="section-kicker">ننجح معًا</p><h2>تحدّي الصف الجماعي</h2></div><span class="journey-emoji">🤝</span></div>
+            <p class="muted">كل نشاط مكتمل يضيف نجمة إلى إنجاز الصف. بالتعاون نصل إلى هدفنا!</p>
+            <div class="team-progress-head"><span>هدف الصف: 30 نجمة</span><strong id="classStarCount">0 / 30</strong></div>
+            <div class="progress-track"><div class="progress-fill" id="classProgressFill"></div></div>
+            <div class="team-footer"><span>🌟 معًا نقرأ ونرتقي</span><span id="teamMessage">هيا نبدأ!</span></div>
+          </section>
+        </div>
+
+        <aside class="side-column">
+          <section class="panel profile-panel">
+            <div class="profile-top"><div class="avatar" id="studentAvatar">🧒</div><span class="live-dot">ملفي</span></div>
+            <h2 id="profileName">قارئنا الصغير</h2><p class="muted">قارئ واعد في الصف الأول</p>
+            <div class="profile-level"><span>مستوى القراءة</span><strong id="readingLevel">مستكشف الحروف</strong></div>
+            <div class="progress-track"><div class="progress-fill" id="personalProgressFill"></div></div>
+            <div class="profile-mini-stats"><span>⭐ <b id="profilePoints">0</b> نقطة</span><span>🎯 <b id="profileDone">0</b> أنشطة</span></div>
+          </section>
+
+          <section class="panel badges-panel">
+            <div class="mini-heading"><h3>أوسمتي الجميلة</h3><span>🏅</span></div>
+            <div id="badgeList" class="badge-list"></div>
+          </section>
+
+          <section class="oman-note">
+            <div class="oman-note-icon">🇴🇲</div><div><strong>أنا عُماني أعتز بهويتي</strong><p>أحافظ على لغتي، وأحترم الآخرين، وأعتني ببيئتي.</p></div>
+          </section>
+          <section class="panel teacher-shortcut">
+            <div class="mini-heading"><h3>مساحة المعلمة</h3><span>📝</span></div>
+            <p class="muted">تابعي إنجازات الصف واطّلعي على ملخص تقدّم كل طالب.</p>
+            <button class="outline-button" id="openTeacher">فتح لوحة المعلمة ←</button>
+          </section>
+        </aside>
+      </section>
+
+      <footer class="footer"><div class="footer-brand">ساحة الألعاب ✦</div><p>مبادرة إلكترونية في مادة أحب لغتي · الصف الأول</p><p>مدرسة للتعليم الأساسي · سلطنة عُمان</p><small>نسخة تجريبية تعليمية — تُحفظ بيانات العرض على هذا الجهاز فقط.</small></footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop hidden" id="activityModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" data-close="activityModal" aria-label="إغلاق">×</button>
+      <div class="modal-emoji" id="modalEmoji">📚</div><p class="section-kicker" id="modalKicker">نشاط تفاعلي</p><h2 id="modalTitle">حديقة الحروف</h2><p class="muted" id="modalInstruction">اختر الإجابة الصحيحة.</p>
+      <div id="questionArea"></div>
+      <div id="feedback" class="feedback" aria-live="polite"></div>
+      <div class="modal-actions"><button class="outline-button" data-close="activityModal">العودة للمسار</button><button class="primary-button" id="nextQuestionBtn" disabled>التالي ←</button></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop hidden" id="teacherModal" role="dialog" aria-modal="true" aria-labelledby="teacherTitle">
+    <div class="modal-card teacher-modal-card">
+      <button class="modal-close" data-close="teacherModal" aria-label="إغلاق">×</button>
+      <p class="section-kicker">مساحة المتابعة</p><h2 id="teacherTitle">لوحة المعلمة 👩‍🏫</h2><p class="muted">ملخص تجريبي للتقدّم المحفوظ على هذا الجهاز.</p>
+      <div class="teacher-summary" id="teacherSummary"></div>
+      <div class="report-table-wrap"><table><thead><tr><th>اسم الطالب</th><th>النقاط</th><th>الأنشطة</th><th>التقدم</th><th>تعزيز</th></tr></thead><tbody id="studentReportRows"></tbody></table></div>
+      <div class="teacher-actions"><button class="primary-button" id="classRewardBtn">🎉 منح الصف تعزيزًا جماعيًا</button><button class="outline-button" id="exportReportBtn">تنزيل تقرير CSV</button><button class="outline-button" id="resetDemoBtn">إعادة ضبط النموذج</button></div>
+      <p class="tiny-note">للتجربة فقط: لا توجد حسابات حقيقية أو مزامنة بين الأجهزة في هذه النسخة.</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
